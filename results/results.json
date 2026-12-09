@@ -1,0 +1,14 @@
+{
+  "kind_form_checks_passed": 12,
+  "kind_form_checks_total": 12,
+  "arg_vs_expanded_mismatch": 0,
+  "unsound_accepts": 0,
+  "accept_expanded_p30": 0.4507,
+  "accept_argument_p30": 0.4507,
+  "accept_constant_p30": 0.383,
+  "accept_opaque_p30": 0.2607,
+  "falserej_constant_p30": 0.1501,
+  "falserej_opaque_p30": 0.4216,
+  "falserej_constant_d6": 0.1653,
+  "falserej_opaque_d6": 0.4262
+}
